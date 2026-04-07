@@ -2,7 +2,7 @@
 
 To ensure consistency, readability, and maintainability, all unit tests should follow the naming convention:
 
-`methodUnderTest_shouldExpectedBehavior_whenCondition`
+`methodUnderTest_ShouldExpectedBehavior_WhenCondition`
 
 This pattern clearly communicates:
 
@@ -22,6 +22,6 @@ This pattern clearly communicates:
 ### Good examples
 
 ```java
-upload_shouldReturnCreatedResponse_whenRequestIsValid
-upload_shouldThrowValidationException_whenFileIsInvalid
-upload_shouldSaveMultipleFiles_whenMultipleFilesProvided
+upload_ShouldReturnCreatedResponse_WhenRequestIsValid
+upload_ShouldThrowValidationException_WhenFileIsInvalid
+upload_ShouldSaveMultipleFiles_WhenMultipleFilesProvided
